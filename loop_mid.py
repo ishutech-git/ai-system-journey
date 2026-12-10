@@ -1,15 +1,19 @@
-total_requests=0
+print("-_-COMMON CHECKING TOTAL GPU REQUEST-_-")
 
-while True :
-    command=input("Enter 'send' to process request and 'exit' to stop").lower()
+total_requests= 0
 
-    if command == "exit" :
-        print("Shut down Server")
-        break
-    elif command == "send" :
-        total_requests=total_requests + 1
-        print("Request" ,total_requests, "Processed     Successfully!")
-    else:
-        print("INVALID, TRY AGAIN")
+while True:
+   command=input("Enter 'send' To Proceed Request or 'scan' To Check GPU and 'exit' To Stop :").lower()
 
-print("FINAL REPORT: Total Request Handled" ,total_requests)
+   if command == "send" :
+       print("RESULTS : PROCEED SUCCESSFULLY!")
+       total_requests = total_requests + 1
+   elif command == "scan" :
+       print("RESULTS : GPU TEMP-60 | HEALTH-GOOD |")
+   elif command == "exit" :
+       print("SYSTEM IS SHUTING DOWN")
+       break
+   else :
+       print("INVAILID TEXT, TRY AGAIN")
+
+print("FINAL RESULT : TOTAL REQUEST HANDLED ",total_requests)
